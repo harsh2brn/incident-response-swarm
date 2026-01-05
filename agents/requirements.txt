@@ -1,0 +1,5 @@
+confluent-kafka
+redis
+openai
+python-dotenv
+requests
